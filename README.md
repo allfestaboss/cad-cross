@@ -1,5 +1,6 @@
 # cad-cross — 土木・機械・建築の CAD 形式を、1つのパーサで読む
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21862369.svg)](https://doi.org/10.5281/zenodo.21862369)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 CAD横断シリーズは「業界ごとに納品形式が違う」という前提で始めた。**それは誤りだった。**
@@ -148,6 +149,23 @@ AI実務到達度インデックス — 専門職ごとに AI の到達点を同
 | [kikai-bench](https://github.com/allfestaboss/kikai-bench) | 機械図面の幾何公差を**読めるか**（STEP AP242） |
 | [bim-bench](https://github.com/allfestaboss/bim-bench) | BIM の空間構造を**読めるか**（IFC） |
 | **cad-cross** | **その3形式が同じ器だったこと** |
+
+## 引用
+
+```bibtex
+@software{ohkubo_cad_cross_2026,
+  author    = {Ohkubo, Boss},
+  title     = {cad-cross: 土木・機械・建築の CAD 形式は同じ ISO 10303-21 だった},
+  year      = {2026},
+  version   = {1.0.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.21862368},
+  url       = {https://github.com/allfestaboss/cad-cross}
+}
+```
+
+版を問わず引用する場合は Concept DOI `10.5281/zenodo.21862368`、
+再現性を担保する場合は Version DOI `10.5281/zenodo.21862369` を使う。
 
 ## ライセンス
 
