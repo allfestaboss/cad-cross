@@ -1,0 +1,37 @@
+NOTICE — 一次資料の取り扱い / Note on source materials
+========================================================
+
+`LICENSE` の MIT は、本リポジトリの**コードと文章**に適用されます。
+The MIT License covers the code and prose in this repository.
+
+**データは同梱していません。** 3業界とも配布条件が違い、うち1つは
+再配布が明示的に禁止されているためです。いずれも無償で取得できます。
+
+同梱していないもの / NOT bundled
+---------------------------------
+
+1. 土木 — SXF (P21形式) 図面作成例 20本
+   国土交通省 CALS/EC 電子納品ポータル
+   https://www.cals-ed.go.jp/cri_ex_drawing/
+
+   **「第三者への再配布・販売禁止」と明記されているため同梱できません。**
+   「実際の設計や工事図面として利用することはできません」との注記もあります。
+   取得手順は README.md にあります。
+
+2. 機械 — STEP AP242 モデル
+   NIST / CAx Implementor Forum の公開テストモデル。
+   再配布の制限はありませんが、本リポジトリはコードのみを収めるため
+   同梱していません。kikai-bench に同梱されています。
+
+3. 建築 — IFC サンプル
+   buildingSMART International "Sample-Test-Files" (CC BY 4.0)
+   https://github.com/buildingSMART/Sample-Test-Files
+   再配布可能ですが、同じ理由で同梱していません。bim-bench に同梱されています。
+
+同梱している step.py について
+------------------------------
+
+`step.py` は bim-bench / kikai-bench と**同一のコード**です（説明文のみ異なる）。
+本リポジトリの主張が「同じパーサで3業界を読んだ」である以上、その「同じ」を
+読者が確認できる必要があるため、複製して同梱しています。
+`cross.py` は起動時に、隣に置かれた両ベンチのものと SHA-256 を突き合わせます。

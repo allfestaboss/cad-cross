@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+
+# データは同梱しない。取得手順は README.md に記載。
+samples/
+corpus/
